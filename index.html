@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The World of Haruki Murakami</title>
+  <meta name="description" content="A shelf of Haruki Murakami’s books. Click any cover for a short summary.">
+  <meta name="theme-color" content="#f7f4ee">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;0,9..144,700;1,9..144,520&family=Outfit:wght@300;400;500;600&family=Vazirmatn:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/output.css">
+  <script>
+    try {
+      if (localStorage.getItem("murakami-theme") === "dark") {
+        document.documentElement.classList.add("dark");
+      }
+    } catch (error) {}
+  </script>
+</head>
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2">Skip to books</a>
+
+  <div class="mx-auto flex min-h-screen w-full flex-col bg-paper lg:my-4 lg:h-[calc(100vh-2rem)] lg:min-h-0 lg:max-w-[min(1440px,calc(100%-2rem))] lg:flex-row lg:overflow-hidden lg:rounded-[32px] lg:border lg:border-white/70 lg:shadow-[0_24px_70px_rgba(40,30,20,0.08)]">
+    <aside class="relative flex flex-col bg-sidebar lg:w-[268px] lg:shrink-0 lg:overflow-y-auto lg:border-r lg:border-line" aria-label="Haruki Murakami">
+      <div class="flex items-center justify-between px-6 pb-2 pt-7 lg:px-7">
+        <button type="button" data-nav="home" class="text-left">
+          <span class="block font-serif text-[2.05rem] font-medium leading-[0.92] tracking-tight text-ink">Haruki<br>Murakami</span>
+        </button>
+        <button type="button" id="menu-toggle" class="h-10 w-10 place-items-center rounded-full text-ink" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h12"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="nav" class="mt-6 px-4 lg:px-5" aria-label="Primary">
+        <button type="button" class="nav-btn" data-nav="home">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1v-9.5z"/></svg>
+          Home
+        </button>
+        <button type="button" class="nav-btn" data-nav="books">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4.5h9.5A2.5 2.5 0 0 1 18 7v12.5H8A2.5 2.5 0 0 0 5.5 22V7A2.5 2.5 0 0 1 8 4.5H6z"/><path d="M6 4.5A2.5 2.5 0 0 0 3.5 7v12"/></svg>
+          Books
+        </button>
+        <button type="button" class="nav-btn" data-nav="about">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3.5 14.2 9l5.8.4-4.5 3.8 1.4 5.6L12 16.2 7.1 18.8 8.5 13.2 4 9.4 9.8 9 12 3.5z"/></svg>
+          About
+        </button>
+        <button type="button" class="nav-btn" data-nav="more">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2"/></svg>
+          More
+        </button>
+      </nav>
+
+      <div class="relative z-10 mt-auto hidden px-7 pb-24 pt-8 lg:block">
+        <div class="h-40 w-40 overflow-hidden rounded-full bg-[#d9d4cc] shadow-[0_10px_30px_rgba(40,30,20,0.08)]">
+          <img src="assets/img/portrait.jpg" alt="Haruki Murakami" class="portrait">
+        </div>
+        <figure class="mt-6 max-w-[210px]">
+          <blockquote class="font-serif text-[15px] italic leading-relaxed text-ink">“If you remember me, then I don’t care if everyone else forgets.”</blockquote>
+          <figcaption class="mt-3 text-xs tracking-wide text-muted">— Haruki Murakami</figcaption>
+        </figure>
+      </div>
+
+      <svg class="pointer-events-none absolute bottom-0 left-0 hidden w-44 lg:block" viewBox="0 0 180 120" aria-hidden="true">
+        <path d="M-4 118 C30 90 40 70 78 62 C104 56 120 70 150 48" fill="none" stroke="#5a3b40" stroke-width="1.4"/>
+        <g fill="#f3b7c4">
+          <g transform="translate(78 60)"><circle cx="0" cy="-6" r="4"/><circle cx="5" cy="-1" r="4"/><circle cx="3" cy="5" r="4"/><circle cx="-4" cy="5" r="4"/><circle cx="-6" cy="-1" r="4"/><circle cx="0" cy="0" r="2" fill="#f3d48a"/></g>
+          <g transform="translate(128 52)"><circle cx="0" cy="-5" r="3.4"/><circle cx="4" cy="-1" r="3.4"/><circle cx="2.5" cy="4" r="3.4"/><circle cx="-3" cy="4" r="3.4"/><circle cx="-5" cy="-1" r="3.4"/><circle cx="0" cy="0" r="1.7" fill="#f3d48a"/></g>
+          <g transform="translate(40 96)"><circle cx="0" cy="-4" r="3"/><circle cx="3.5" cy="-1" r="3"/><circle cx="2" cy="3.5" r="3"/><circle cx="-2.6" cy="3.5" r="3"/><circle cx="-4" cy="-1" r="3"/><circle cx="0" cy="0" r="1.5" fill="#f3d48a"/></g>
+        </g>
+      </svg>
+    </aside>
+
+    <main id="main" class="scroller min-w-0 flex-1 px-5 py-5 sm:px-8 lg:overflow-y-auto lg:px-10 lg:py-7">
+      <div class="flex items-center gap-3">
+        <form id="search-form" class="relative min-w-0 flex-1" role="search">
+          <label class="sr-only" for="search">Search for a book</label>
+          <svg viewBox="0 0 24 24" class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-soft" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16.5 20 20.5"/></svg>
+          <input id="search" class="search-input h-12 w-full rounded-full border border-line bg-search pl-11 pr-12 text-base text-ink outline-none placeholder:text-soft" type="search" placeholder="Search for a book..." autocomplete="off" enterkeyhint="search">
+          <button type="button" id="clear-search" class="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full text-lg text-muted hover:text-ink" hidden aria-label="Clear search">×</button>
+        </form>
+        <button type="button" id="theme-toggle" class="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-line bg-search text-ink" aria-label="Switch to night">
+          <svg class="icon-moon h-5 w-5" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.2 2.8A8.6 8.6 0 1 0 21.6 16 6.8 6.8 0 0 1 16.2 2.8z"/></svg>
+          <svg class="icon-sun h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg>
+        </button>
+      </div>
+
+      <p id="live" class="sr-only" aria-live="polite"></p>
+
+      <section id="view-home" data-view-panel="home" class="pt-8">
+        <div class="relative md:min-h-[230px]">
+          <div class="relative z-10 max-w-xl lg:max-w-[calc(100%-12rem)]">
+            <p class="text-[11px] font-medium uppercase tracking-[0.32em] text-muted sm:tracking-[0.42em]">The world of</p>
+            <h1 class="mt-3 max-w-full font-serif text-[2rem] font-medium leading-[0.95] tracking-tight text-ink min-[420px]:text-5xl sm:text-6xl">Haruki Murakami</h1>
+            <p class="mt-4 font-serif text-xl italic text-ink">Stories that stay with you.</p>
+            <p class="mt-2 text-sm text-muted" lang="fa">برای خلاصه، روی هر کتاب بزن.</p>
+          </div>
+          <div class="pointer-events-none absolute -top-2 right-0 hidden w-[300px] lg:block xl:w-[340px]" aria-hidden="true">
+            <svg viewBox="0 0 400 250" class="h-auto w-full">
+              <defs>
+                <radialGradient id="moon" cx="40%" cy="38%" r="70%">
+                  <stop offset="0%" stop-color="#fffdf8"/>
+                  <stop offset="55%" stop-color="#f4efe4"/>
+                  <stop offset="100%" stop-color="#e7e0d2"/>
+                </radialGradient>
+              </defs>
+              <circle cx="214" cy="118" r="108" fill="#fff" opacity=".45"/>
+              <circle cx="214" cy="118" r="92" fill="url(#moon)"/>
+              <g fill="#e4dccc" opacity=".7">
+                <circle cx="176" cy="96" r="10"/>
+                <circle cx="236" cy="78" r="6"/>
+                <circle cx="250" cy="132" r="8"/>
+                <circle cx="196" cy="150" r="5"/>
+              </g>
+              <path d="M400 18C348 36 330 58 292 74c-28 12-46 8-70 28" fill="none" stroke="#5c3a40" stroke-width="1.6"/>
+              <path d="M332 62c18 10 26 8 34 20" fill="none" stroke="#5c3a40" stroke-width="1.2"/>
+              <g fill="#f4b8c6">
+                <g transform="translate(300 70)"><circle cx="0" cy="-8" r="5.2"/><circle cx="7" cy="-2" r="5.2"/><circle cx="4" cy="6.5" r="5.2"/><circle cx="-5" cy="6" r="5.2"/><circle cx="-8" cy="-2" r="5.2"/><circle cx="0" cy="0" r="2.5" fill="#f4d48a"/></g>
+                <g transform="translate(348 46)"><circle cx="0" cy="-6" r="4"/><circle cx="5" cy="-1" r="4"/><circle cx="3" cy="5" r="4"/><circle cx="-4" cy="4.5" r="4"/><circle cx="-6" cy="-1.5" r="4"/><circle cx="0" cy="0" r="2" fill="#f4d48a"/></g>
+                <g transform="translate(372 78)"><circle cx="0" cy="-5" r="3.5"/><circle cx="4.2" cy="-1" r="3.5"/><circle cx="2.6" cy="4" r="3.5"/><circle cx="-3.2" cy="3.8" r="3.5"/><circle cx="-5" cy="-1" r="3.5"/><circle cx="0" cy="0" r="1.7" fill="#f4d48a"/></g>
+                <g transform="translate(258 96)"><circle cx="0" cy="-4" r="3"/><circle cx="3.4" cy="-1" r="3"/><circle cx="2" cy="3.2" r="3"/><circle cx="-2.6" cy="3" r="3"/><circle cx="-4" cy="-1" r="3"/><circle cx="0" cy="0" r="1.4" fill="#f4d48a"/></g>
+              </g>
+              <g transform="translate(250 132)" fill="#1c1915">
+                <path d="M62 34c16 1 26-12 22-24" fill="none" stroke="#1c1915" stroke-width="5.5" stroke-linecap="round"/>
+                <ellipse cx="38" cy="40" rx="27" ry="16"/>
+                <circle cx="16" cy="26" r="13.5"/>
+                <path d="M6 20 10 4l8 12z"/>
+                <path d="M15 16l6-12 7 14z"/>
+                <ellipse cx="24" cy="54" rx="9" ry="4.2"/>
+                <ellipse cx="42" cy="55" rx="10" ry="4.2"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div id="shelves" class="mt-10"></div>
+        <figure class="mx-auto mt-14 flex max-w-md items-center gap-4 lg:hidden">
+          <div class="h-24 w-24 shrink-0 overflow-hidden rounded-full bg-[#d9d4cc]">
+            <img src="assets/img/portrait.jpg" alt="" class="portrait">
+          </div>
+          <blockquote class="font-serif text-[15px] italic leading-relaxed text-ink">“If you remember me, then I don’t care if everyone else forgets.”</blockquote>
+        </figure>
+      </section>
+
+      <section id="view-books" data-view-panel="books" class="pt-8" hidden>
+        <p class="text-[11px] font-medium uppercase tracking-[0.32em] text-muted">The library</p>
+        <h1 class="mt-3 font-serif text-4xl font-medium leading-none text-ink sm:text-5xl">All books</h1>
+        <p id="book-count" class="mt-3 text-sm text-muted"></p>
+        <div class="mt-5 flex flex-wrap gap-2" id="kind-filters">
+          <button type="button" class="chip" data-kind="all">All</button>
+          <button type="button" class="chip" data-kind="novel">Novels</button>
+          <button type="button" class="chip" data-kind="stories">Stories</button>
+          <button type="button" class="chip" data-kind="other">Essays &amp; memoirs</button>
+        </div>
+        <div id="catalog" class="mt-8"></div>
+      </section>
+
+      <section id="view-about" data-view-panel="about" class="pt-8" hidden>
+        <p class="text-[11px] font-medium uppercase tracking-[0.32em] text-muted">About</p>
+        <h1 class="mt-3 max-w-xl font-serif text-4xl font-medium leading-[0.95] text-ink sm:text-5xl">A jazz bar, then a well, then a second world.</h1>
+        <div class="mt-8 grid gap-10 lg:grid-cols-[1.4fr_0.8fr]">
+          <div class="max-w-xl space-y-4 text-[17px] leading-8 text-ink/90">
+            <p>Haruki Murakami was born in Kyoto in 1949 and grew up in Kobe. In his twenties he ran a Tokyo jazz bar, Peter Cat. He wrote his first novel, <em>Hear the Wind Sing</em>, in 1979, after an afternoon at a baseball game gave him the sudden idea that he could.</p>
+            <p>The books move between a lonely ordinary day and a room just under it: dry wells, forests, hotels that are not where you left them, cats that know more than people. He translates American fiction, listens to records, and runs. The memoir about running is as close as he comes to telling his own life straight.</p>
+            <p>Open any cover on these shelves. A short note waits behind it — enough to know whether the book is a love story, a quest, or a night that does not end on time.</p>
+          </div>
+          <dl class="grid content-start gap-5 text-sm">
+            <div class="border-t border-line pt-4">
+              <dt class="text-[11px] uppercase tracking-[0.2em] text-muted">Born</dt>
+              <dd class="mt-1 font-serif text-2xl">1949, Kyoto</dd>
+            </div>
+            <div class="border-t border-line pt-4">
+              <dt class="text-[11px] uppercase tracking-[0.2em] text-muted">Grew up</dt>
+              <dd class="mt-1 font-serif text-2xl">Kobe</dd>
+            </div>
+            <div class="border-t border-line pt-4">
+              <dt class="text-[11px] uppercase tracking-[0.2em] text-muted">Jazz bar</dt>
+              <dd class="mt-1 font-serif text-2xl">Peter Cat, Tokyo</dd>
+            </div>
+            <div class="border-t border-line pt-4">
+              <dt class="text-[11px] uppercase tracking-[0.2em] text-muted">First novel</dt>
+              <dd class="mt-1 font-serif text-2xl">1979</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="view-more" data-view-panel="more" class="pt-8" hidden>
+        <p class="text-[11px] font-medium uppercase tracking-[0.32em] text-muted">More</p>
+        <h1 class="mt-3 font-serif text-4xl font-medium leading-none text-ink sm:text-5xl">Where to begin</h1>
+        <p class="mt-3 max-w-lg text-sm leading-6 text-muted">Three doors. Each one opens the same short note you get from the shelves.</p>
+        <div id="starts" class="mt-6 grid gap-3 md:grid-cols-3"></div>
+
+        <h2 class="mt-12 font-serif text-3xl text-ink">A quiet reading order</h2>
+        <ol class="mt-5 max-w-2xl space-y-4 text-[15px] leading-7">
+          <li class="grid grid-cols-[2rem_1fr] gap-2">
+            <span class="font-serif text-xl text-soft">1</span>
+            <span><button type="button" class="font-serif text-xl text-ink" data-book="norwegian-wood">Norwegian Wood</button> or <button type="button" class="font-serif text-xl text-ink" data-book="south">South of the Border, West of the Sun</button> — the realistic novels, if you want people before the strange rooms.</span>
+          </li>
+          <li class="grid grid-cols-[2rem_1fr] gap-2">
+            <span class="font-serif text-xl text-soft">2</span>
+            <span><button type="button" class="font-serif text-xl text-ink" data-book="sheep">A Wild Sheep Chase</button> — the quest stories find their shape. The two short books before it can wait.</span>
+          </li>
+          <li class="grid grid-cols-[2rem_1fr] gap-2">
+            <span class="font-serif text-xl text-soft">3</span>
+            <span><button type="button" class="font-serif text-xl text-ink" data-book="hardboiled">Hard-Boiled Wonderland and the End of the World</button> — two worlds, one story. The clearest door into his other room.</span>
+          </li>
+          <li class="grid grid-cols-[2rem_1fr] gap-2">
+            <span class="font-serif text-xl text-soft">4</span>
+            <span><button type="button" class="font-serif text-xl text-ink" data-book="windup">The Wind-Up Bird Chronicle</button> — the long one. A missing cat, a dry well, and the war underneath a Tokyo backyard.</span>
+          </li>
+          <li class="grid grid-cols-[2rem_1fr] gap-2">
+            <span class="font-serif text-xl text-soft">5</span>
+            <span><button type="button" class="font-serif text-xl text-ink" data-book="kafka">Kafka on the Shore</button> or <button type="button" class="font-serif text-xl text-ink" data-book="iq84">1Q84</button> — later, stranger, and in no hurry.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="view-results" data-view-panel="results" class="pt-8" hidden>
+        <div id="results"></div>
+      </section>
+
+      <p class="mt-12 pb-2 text-center text-[11px] leading-5 text-soft">Short original notes for this shelf. Cover art stays with its publishers.</p>
+    </main>
+  </div>
+
+  <dialog id="book-dialog" class="book-dialog" aria-labelledby="dlg-title">
+    <div class="dlg-scroll relative">
+      <button type="button" id="dlg-close" class="dlg-close" aria-label="Close summary">×</button>
+      <div class="dlg-grid">
+        <div class="dlg-cover-wrap">
+          <img id="dlg-cover" alt="">
+        </div>
+        <div class="px-6 pb-8 pt-5 md:px-8 md:pb-10 md:pt-10">
+          <p id="dlg-meta" class="text-[11px] font-medium uppercase tracking-[0.22em] text-muted"></p>
+          <h2 id="dlg-title" class="mt-3 font-serif text-4xl font-medium leading-[1.05] text-ink"></h2>
+          <p id="dlg-blurb" class="mt-3 max-w-md font-serif text-lg italic leading-snug text-ink"></p>
+          <div lang="fa" dir="rtl" class="summary mt-6 border-t border-line pt-5 text-[1.02rem] leading-9 text-ink">
+            <p id="dlg-fa" class="mb-3 text-lg font-medium"></p>
+            <div id="dlg-paras"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/js/books.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

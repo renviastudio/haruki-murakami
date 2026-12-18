@@ -1,0 +1,14 @@
+{
+  "name": "haruki-murakami",
+  "version": "1.0.0",
+  "description": "A shelf of Haruki Murakami books with a short summary on every cover.",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
